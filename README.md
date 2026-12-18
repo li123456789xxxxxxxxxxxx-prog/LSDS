@@ -1,5 +1,7 @@
 # LSDS
 
+![LSDS - Automação de Lâmpadas](lsds.svg)
+
 Projeto de automação de lâmpadas do Leilson.
 
 ## Robo LSDS (ESP8266)
