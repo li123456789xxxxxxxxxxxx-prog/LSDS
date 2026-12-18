@@ -11,7 +11,7 @@ O arquivo `robo_lsds.ino` é o código de um robô de automação feito com ESP8
 1. O ESP8266 cria a própria rede Wi-Fi, chamada **Robo_LSDS** (não precisa de internet nem de roteador).
 2. Você conecta o celular nessa rede Wi-Fi.
 3. Abre o painel web do robô no navegador (endereço padrão do ESP8266 em modo Access Point: `192.168.4.1`).
-4. No painel, com um rostinho de olhos coloridos que piscam e mudam de cor, você liga e desliga:
+4. No painel aparece o rostinho do robô, com dois olhinhos coloridos que piscam e mudam de cor, e uma boquinha. Por ele você liga e desliga:
    - LED azul interno (GPIO2 / D4)
    - 5 lâmpadas/relés nos pinos D2, D1, D6, D5 e D7
 5. Os botões respondem na hora, sem recarregar a página (AJAX).
