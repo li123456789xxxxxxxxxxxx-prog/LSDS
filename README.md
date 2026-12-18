@@ -1,10 +1,10 @@
 # LSDS
 
-Projeto de código de automação do Leilson.
+Projeto de automação de lâmpadas do Leilson.
 
 ## Robo LSDS (ESP8266)
 
-O arquivo `robo_lsds.ino` é o código do LSDS, feito com ESP8266.
+O arquivo `robo_lsds.ino` é o código do LSDS, feito com ESP8266. A ideia inicial era um robô de automação, mas o projeto virou automação de lâmpadas — ficou só o rostinho no controle.
 
 ### Como funciona
 
